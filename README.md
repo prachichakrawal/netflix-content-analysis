@@ -93,7 +93,7 @@ netflix-content-analysis/
 ## 👩‍💻 Author
 
 **Prachi Chakrawal**
-B.Tech Computer Science (AI & Data Science) — SRMU, Varanasi
+B.Tech Computer Science (AI & Data Science) — SRMU, Lucknow
 📧 [vermaaprachii73@gmail.com]
 🔗 [www.linkedin.com/in/prachi-chakrawal]
 
